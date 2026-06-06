@@ -12,3 +12,18 @@ D:\Coding\C#\BeginnerProjects\DirectedGraphTest\obj\Debug\net10.0\refint\Directe
 D:\Coding\C#\BeginnerProjects\DirectedGraphTest\obj\Debug\net10.0\DirectedGraphTest.pdb
 D:\Coding\C#\BeginnerProjects\DirectedGraphTest\obj\Debug\net10.0\DirectedGraphTest.genruntimeconfig.cache
 D:\Coding\C#\BeginnerProjects\DirectedGraphTest\obj\Debug\net10.0\ref\DirectedGraphTest.dll
+D:\Coding\C#\BeginnerProjects\C# Node Learning Project\bin\Debug\net10.0\DirectedGraphTest.exe
+D:\Coding\C#\BeginnerProjects\C# Node Learning Project\bin\Debug\net10.0\DirectedGraphTest.deps.json
+D:\Coding\C#\BeginnerProjects\C# Node Learning Project\bin\Debug\net10.0\DirectedGraphTest.runtimeconfig.json
+D:\Coding\C#\BeginnerProjects\C# Node Learning Project\bin\Debug\net10.0\DirectedGraphTest.dll
+D:\Coding\C#\BeginnerProjects\C# Node Learning Project\bin\Debug\net10.0\DirectedGraphTest.pdb
+D:\Coding\C#\BeginnerProjects\C# Node Learning Project\obj\Debug\net10.0\DirectedGraphTest.GeneratedMSBuildEditorConfig.editorconfig
+D:\Coding\C#\BeginnerProjects\C# Node Learning Project\obj\Debug\net10.0\DirectedGraphTest.AssemblyInfoInputs.cache
+D:\Coding\C#\BeginnerProjects\C# Node Learning Project\obj\Debug\net10.0\DirectedGraphTest.AssemblyInfo.cs
+D:\Coding\C#\BeginnerProjects\C# Node Learning Project\obj\Debug\net10.0\DirectedGraphTest.csproj.CoreCompileInputs.cache
+D:\Coding\C#\BeginnerProjects\C# Node Learning Project\obj\Debug\net10.0\DirectedGraphTest.sourcelink.json
+D:\Coding\C#\BeginnerProjects\C# Node Learning Project\obj\Debug\net10.0\DirectedGraphTest.dll
+D:\Coding\C#\BeginnerProjects\C# Node Learning Project\obj\Debug\net10.0\refint\DirectedGraphTest.dll
+D:\Coding\C#\BeginnerProjects\C# Node Learning Project\obj\Debug\net10.0\DirectedGraphTest.pdb
+D:\Coding\C#\BeginnerProjects\C# Node Learning Project\obj\Debug\net10.0\DirectedGraphTest.genruntimeconfig.cache
+D:\Coding\C#\BeginnerProjects\C# Node Learning Project\obj\Debug\net10.0\ref\DirectedGraphTest.dll

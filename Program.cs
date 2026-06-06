@@ -25,6 +25,23 @@ namespace Project
                     break;
                 case "2":
                     Console.WriteLine("test");
+                    Console.WriteLine("Enter the ID of the first node:");
+                    int fromId = int.Parse(Console.ReadLine());
+                    Console.WriteLine("Enter the ID of the second node:");
+                    int toId = int.Parse(Console.ReadLine());
+                    NodeObject fromNode = (NodeObject)Functions.FindNodeById(fromId, nodes);
+                    NodeObject toNode = (NodeObject)Functions.FindNodeById(toId, nodes);
+                    if (true == Functions.CheckNodesExist(fromId, nodes))
+                        {
+                            if (true == Functions.CheckNodesExist(toId, nodes))
+                            {
+                                int edgeId = edges.Count;
+                                EdgeObject edge = new EdgeObject(fromNode, toNode, edgeId);
+                                edges.Add(edge);
+                                Console.WriteLine($"Edge created between {fromNode.Name} and {toNode.Name}");
+                            }
+                        }
+                    
                     break;
                 case "3":
                     Console.WriteLine("");

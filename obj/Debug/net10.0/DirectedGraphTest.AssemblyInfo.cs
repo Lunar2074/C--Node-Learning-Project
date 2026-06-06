@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DirectedGraphTest")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cb08b281d3e093545d984b36bcb7c9cac3b63508")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+62493fe06e3069c1663296170726f184ee6ae392")]
 [assembly: System.Reflection.AssemblyProductAttribute("DirectedGraphTest")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DirectedGraphTest")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

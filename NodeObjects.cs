@@ -16,12 +16,15 @@ namespace Project
     {
         public NodeObject From { get;}
         public NodeObject To { get;}
+        public int Id { get; }
         public bool Exists { get; set; }
-        public EdgeObject(NodeObject from, NodeObject to)
+        public EdgeObject(NodeObject from, NodeObject to, int id)
         {
             From = from;
             To = to;
             Exists = true;
+            Id = id;
+
         }
     }
 
