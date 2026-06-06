@@ -64,11 +64,11 @@ namespace Project
             {
                 if (edge.From == node) // checks if the current edge starts from the node
                 {
-                    Console.WriteLine($"- {edge.To.Name}");
+                    Console.WriteLine($"- Edge Towards {edge.To.Name}");
                 }
                 else if (edge.To == node) // checks if the current edge ends at the node
                 {
-                    Console.WriteLine($"- {edge.From.Name}");
+                    Console.WriteLine($"- Edge From {edge.From.Name}");
                 }
             }
         }
